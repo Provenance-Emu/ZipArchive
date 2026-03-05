@@ -6,12 +6,12 @@ import PackageDescription
 let package = Package(
     name: "ZipArchive",
     platforms: [
-        .iOS("15.5"),
-        .tvOS("15.4"),
+        .iOS(.v17),
+        .tvOS(.v17),
         .macOS(.v10_15),
         .visionOS("1.0"),
         .watchOS("8.4"),
-        .macCatalyst("13.0")
+        .macCatalyst(.v17)
     ],
     products: [
         .library(name: "ZipArchive", targets: ["ZipArchive"]),
